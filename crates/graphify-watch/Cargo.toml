@@ -18,8 +18,8 @@ graphify-extract = { workspace = true }
 graphify-report = { workspace = true }
 graphify-security = { workspace = true }
 indexmap = { workspace = true }
-notify = "8"
-notify-debouncer-full = "0.7"
+notify = "9"
+notify-debouncer-full = "0.8"
 serde_json = { workspace = true }
 thiserror = { workspace = true }
 
